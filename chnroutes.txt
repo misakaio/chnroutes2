@@ -1,5 +1,5 @@
-# 4818721 routes were dumped from us-iad01-rs01cn-b at Sat Dec  5 09:00:04 UTC 2026.
-# Found 62801 routes matching, aggregated to 3874.
+# 4818630 routes were dumped from us-iad01-rs01cn-b at Sat Dec  5 10:00:04 UTC 2026.
+# Found 62800 routes matching, aggregated to 3873.
 1.1.8.0/24
 1.2.4.0/24
 1.8.1.0/24
@@ -2665,7 +2665,6 @@
 160.20.18.0/23
 160.22.188.0/24
 160.25.194.0/23
-160.30.230.0/23
 160.83.110.0/24
 160.187.128.0/23
 160.191.0.0/24
